@@ -1,1 +1,3 @@
-# bai_tap_lon_lap_trinh_game_1_9
+# Bài tập lớn của học phần Lập trình Game (1) - nhóm 9
+## Sinh viên thực hiện: Trần Thanh Phong - 21IT298 - 21SE2.
+### Chủ đề: Swallow Fish.
