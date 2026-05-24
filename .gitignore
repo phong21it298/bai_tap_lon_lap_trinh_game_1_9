@@ -1,0 +1,17 @@
+#Chặn các thư mục nặng ở bất kỳ đâu (không có dấu / ở đầu).
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[MemoryCaptures]/
+
+#Chặn các file rác của Unity và Visual Studio.
+*.csproj
+*.unityproj
+*.sln
+*.userprefs
+*.mono
+*.bak
+*.log
